@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regalo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #000000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    video {
+      width: 100%;
+      max-width: 480px;
+      height: auto;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <video src="animacion.mp4" controls playsinline></video>
+</body>
+</html>
